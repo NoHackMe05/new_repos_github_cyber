@@ -1,65 +1,110 @@
 [
     {
-        "name": "UmbrellaSpoofer-resocket",
-        "url": "https://github.com/Igniaemage/UmbrellaSpoofer-resocket",
-        "description": "Umbrella Spoofer v2.0.4 scans hwid reset beside hwid checker. hwid ban tally, smbios board, volume label, nic oui, snapshot pair, disk serial, caller id, device fingerprint, webgl canvases. ",
-        "stars": 81,
+        "name": "infosec-cert-black-friday-2026",
+        "url": "https://github.com/v3nomtech/infosec-cert-black-friday-2026",
+        "description": "\ud83d\udee1\ufe0f  Black Friday & Cyber Monday 2026 deals on cybersecurity certifications, exam vouchers, training & hacking labs: OSCP+, CEH, CISSP, CRTP, HTB, TryHackMe & more. Statuses refresh automatically, no affiliate links, PRs welcome.",
+        "stars": 117,
+        "language": "Python",
+        "created_at": "2026-11-16T07:51:34Z",
+        "updated_at": "2026-11-22T04:46:15Z"
+    },
+    {
+        "name": "avast-premium-security-win",
+        "url": "https://github.com/hendersonbharat/avast-premium-security-win",
+        "description": "Avast - antivirus and internet security suite for real-time threat detection, firewall protection and ransomware shielding on Windows 10/11",
+        "stars": 100,
         "language": null,
-        "created_at": "2026-11-12T17:00:03Z",
-        "updated_at": "2026-11-14T14:53:29Z"
+        "created_at": "2026-11-21T13:22:53Z",
+        "updated_at": "2026-11-22T05:26:43Z"
     },
     {
-        "name": "deepseek-uncensored",
-        "url": "https://github.com/routerhubSI/deepseek-uncensored",
-        "description": "Every uncensored and abliterated DeepSeek build \u2014 V4.1 Flash 1017 Abliterated (the pinned, reproducible build that ranks third on the AA Cyber benchmark), V4 Pro, the tuned variants, abliterated GGUF builds and a cyber red-team prompt library. Maintained by RouterHub.",
-        "stars": 71,
-        "language": "Python",
-        "created_at": "2026-11-12T04:44:07Z",
-        "updated_at": "2026-11-14T19:24:40Z"
+        "name": "norton-360-deluxe-win",
+        "url": "https://github.com/techlabs21/norton-360-deluxe-win",
+        "description": "Norton - cybersecurity suite for antivirus protection, VPN encryption and password management on Windows 10/11",
+        "stars": 98,
+        "language": null,
+        "created_at": "2026-11-21T16:12:07Z",
+        "updated_at": "2026-11-22T05:19:00Z"
     },
     {
-        "name": "colab-qwen38-g4",
-        "url": "https://github.com/mizorewww/colab-qwen38-g4",
-        "description": "One-click & interactive deployment of Qwen3.8-Flash-Next-CYBERSECURITY-NVFP4 (262K context + MTP NEXTN) on Google Colab G4 GPU (RTX PRO 6000 Blackwell 96GB)",
-        "stars": 53,
-        "language": "Python",
-        "created_at": "2026-11-10T09:01:25Z",
-        "updated_at": "2026-11-15T01:29:58Z"
+        "name": "kaspersky-premium-win",
+        "url": "https://github.com/imadstudio/kaspersky-premium-win",
+        "description": "Kaspersky - cybersecurity suite for real-time malware protection, password management and VPN encryption on Windows 10/11",
+        "stars": 98,
+        "language": null,
+        "created_at": "2026-11-21T14:45:01Z",
+        "updated_at": "2026-11-22T05:27:25Z"
     },
     {
-        "name": "ctfd-flagprint",
-        "url": "https://github.com/rj-karan/ctfd-flagprint",
-        "description": "Stop flag sharing in CTFd: every team gets its own flag and its own files, and a shared flag tells you who leaked it.",
-        "stars": 19,
-        "language": "Python",
-        "created_at": "2026-11-11T05:39:32Z",
-        "updated_at": "2026-11-13T17:25:15Z"
+        "name": "kaspersky-premium-win",
+        "url": "https://github.com/orlovradha5255/kaspersky-premium-win",
+        "description": "Kaspersky - cybersecurity suite for real-time malware protection, password management and VPN encryption on Windows 10/11",
+        "stars": 98,
+        "language": null,
+        "created_at": "2026-11-21T17:04:40Z",
+        "updated_at": "2026-11-22T05:26:38Z"
     },
     {
-        "name": "unredact.tools",
-        "url": "https://github.com/NPCmillionaire/unredact.tools",
-        "description": "See what your files leak (GPS, serials, authors, failed redactions, deleted text, watermarks), then scrub them.",
+        "name": "kaspersky-premium-win",
+        "url": "https://github.com/kernelbest/kaspersky-premium-win",
+        "description": "Kaspersky - cybersecurity suite for real-time malware protection, password management and VPN encryption on Windows 10/11",
+        "stars": 97,
+        "language": null,
+        "created_at": "2026-11-21T15:15:12Z",
+        "updated_at": "2026-11-22T05:22:17Z"
+    },
+    {
+        "name": "norton-360-deluxe-win",
+        "url": "https://github.com/kemal-hidayat/norton-360-deluxe-win",
+        "description": "Norton - cybersecurity suite for antivirus protection, VPN encryption and password management on Windows 10/11",
+        "stars": 95,
+        "language": null,
+        "created_at": "2026-11-21T14:35:06Z",
+        "updated_at": "2026-11-22T05:21:30Z"
+    },
+    {
+        "name": "surfshark-win",
+        "url": "https://github.com/openfoxwind7/surfshark-win",
+        "description": "Surfshark - VPN and cybersecurity suite for encrypted browsing, ad blocking and multi-hop connections on Windows 10/11",
+        "stars": 93,
+        "language": null,
+        "created_at": "2026-11-21T16:28:26Z",
+        "updated_at": "2026-11-22T05:26:36Z"
+    },
+    {
+        "name": "leaked-key-playbooks",
+        "url": "https://github.com/krishkhinchi/leaked-key-playbooks",
+        "description": "Provides instructions for responding when API keys, passwords, or secret tokens accidentally become public",
+        "stars": 59,
+        "language": "TypeScript",
+        "created_at": "2026-11-16T07:52:03Z",
+        "updated_at": "2026-11-21T17:09:21Z"
+    },
+    {
+        "name": "turingpot",
+        "url": "https://github.com/tracebit-com/turingpot",
+        "description": "An open-source AI agent honeypot proof of concept for investigating ARTEX and other autonomous offensive frameworks (AOFs).",
+        "stars": 44,
+        "language": "JavaScript",
+        "created_at": "2026-11-19T17:04:07Z",
+        "updated_at": "2026-11-21T06:57:48Z"
+    },
+    {
+        "name": "cipherguard",
+        "url": "https://github.com/ancillacarold-03/cipherguard",
+        "description": "CipherGuard \ud83d\udd10 is a Python-based cybersecurity tool that evaluates users' digital safety practices through interactive questions, identifies potential security risks, and generates personalized reports with recommendations to improve data protection and online safety.",
         "stars": 14,
-        "language": "Python",
-        "created_at": "2026-11-12T19:23:51Z",
-        "updated_at": "2026-11-14T05:07:38Z"
+        "language": "HTML",
+        "created_at": "2026-11-18T12:59:54Z",
+        "updated_at": "2026-11-18T16:52:11Z"
     },
     {
-        "name": "RiskKey",
-        "url": "https://github.com/Ayzen1003/RiskKey",
-        "description": "Automatisation d'une analyse de risques EBIOS RM : validation YAML, calcul de la menace et des niveaux de risque, matrices et rapport HTML autonome. Interface web locale et suggestions IA \u00e0 valider. Outil p\u00e9dagogique, non affili\u00e9 \u00e0 l'ANSSI.",
+        "name": "claude-purge",
+        "url": "https://github.com/kaso-shit/claude-purge",
+        "description": "claude purge \u00b7 \u4f5c\u8005 \u5955\u68a8 \u00b7 Claude Desktop \u7834\u7532\u8865\u4e01\u5f15\u64ce\uff0816 \u7c7b\u6e05\u5355\u7248\uff09\u3002\u7981\u6b62\u5546\u7528\uff0c\u4ec5\u4f9b\u4e2a\u4eba\u5b66\u4e60\u7814\u7a76\u3002",
         "stars": 12,
-        "language": "Python",
-        "created_at": "2026-11-10T19:42:18Z",
-        "updated_at": "2026-11-11T10:01:21Z"
-    },
-    {
-        "name": "MaldocTrace",
-        "url": "https://github.com/debugactiveprocess/MaldocTrace",
-        "description": "Malicious Office document analyzer for defenders, in Go. Emulates VBA and Excel 4.0 macros in a simulated sandbox, rebuilds stomped macros from p-code, detects Equation Editor, CVE-2017-0199 and CVE-2026-21509 exploits, and triages RTF, OneNote, emails and archives into a verdict and IOCs, without running the sample.",
-        "stars": 12,
-        "language": "Go",
-        "created_at": "2026-11-11T14:54:21Z",
-        "updated_at": "2026-11-14T08:53:54Z"
+        "language": "JavaScript",
+        "created_at": "2026-11-18T14:08:52Z",
+        "updated_at": "2026-11-21T16:32:33Z"
     }
 ]
