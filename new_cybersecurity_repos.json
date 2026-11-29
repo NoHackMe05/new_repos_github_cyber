@@ -1,110 +1,74 @@
 [
     {
-        "name": "infosec-cert-black-friday-2026",
-        "url": "https://github.com/v3nomtech/infosec-cert-black-friday-2026",
-        "description": "\ud83d\udee1\ufe0f  Black Friday & Cyber Monday 2026 deals on cybersecurity certifications, exam vouchers, training & hacking labs: OSCP+, CEH, CISSP, CRTP, HTB, TryHackMe & more. Statuses refresh automatically, no affiliate links, PRs welcome.",
-        "stars": 117,
-        "language": "Python",
-        "created_at": "2026-11-16T07:51:34Z",
-        "updated_at": "2026-11-22T04:46:15Z"
-    },
-    {
-        "name": "avast-premium-security-win",
-        "url": "https://github.com/hendersonbharat/avast-premium-security-win",
-        "description": "Avast - antivirus and internet security suite for real-time threat detection, firewall protection and ransomware shielding on Windows 10/11",
-        "stars": 100,
-        "language": null,
-        "created_at": "2026-11-21T13:22:53Z",
-        "updated_at": "2026-11-22T05:26:43Z"
-    },
-    {
-        "name": "norton-360-deluxe-win",
-        "url": "https://github.com/techlabs21/norton-360-deluxe-win",
-        "description": "Norton - cybersecurity suite for antivirus protection, VPN encryption and password management on Windows 10/11",
-        "stars": 98,
-        "language": null,
-        "created_at": "2026-11-21T16:12:07Z",
-        "updated_at": "2026-11-22T05:19:00Z"
-    },
-    {
-        "name": "kaspersky-premium-win",
-        "url": "https://github.com/imadstudio/kaspersky-premium-win",
-        "description": "Kaspersky - cybersecurity suite for real-time malware protection, password management and VPN encryption on Windows 10/11",
-        "stars": 98,
-        "language": null,
-        "created_at": "2026-11-21T14:45:01Z",
-        "updated_at": "2026-11-22T05:27:25Z"
-    },
-    {
-        "name": "kaspersky-premium-win",
-        "url": "https://github.com/orlovradha5255/kaspersky-premium-win",
-        "description": "Kaspersky - cybersecurity suite for real-time malware protection, password management and VPN encryption on Windows 10/11",
-        "stars": 98,
-        "language": null,
-        "created_at": "2026-11-21T17:04:40Z",
-        "updated_at": "2026-11-22T05:26:38Z"
-    },
-    {
-        "name": "kaspersky-premium-win",
-        "url": "https://github.com/kernelbest/kaspersky-premium-win",
-        "description": "Kaspersky - cybersecurity suite for real-time malware protection, password management and VPN encryption on Windows 10/11",
-        "stars": 97,
-        "language": null,
-        "created_at": "2026-11-21T15:15:12Z",
-        "updated_at": "2026-11-22T05:22:17Z"
-    },
-    {
-        "name": "norton-360-deluxe-win",
-        "url": "https://github.com/kemal-hidayat/norton-360-deluxe-win",
-        "description": "Norton - cybersecurity suite for antivirus protection, VPN encryption and password management on Windows 10/11",
-        "stars": 95,
-        "language": null,
-        "created_at": "2026-11-21T14:35:06Z",
-        "updated_at": "2026-11-22T05:21:30Z"
-    },
-    {
-        "name": "surfshark-win",
-        "url": "https://github.com/openfoxwind7/surfshark-win",
-        "description": "Surfshark - VPN and cybersecurity suite for encrypted browsing, ad blocking and multi-hop connections on Windows 10/11",
-        "stars": 93,
-        "language": null,
-        "created_at": "2026-11-21T16:28:26Z",
-        "updated_at": "2026-11-22T05:26:36Z"
-    },
-    {
-        "name": "leaked-key-playbooks",
-        "url": "https://github.com/krishkhinchi/leaked-key-playbooks",
-        "description": "Provides instructions for responding when API keys, passwords, or secret tokens accidentally become public",
-        "stars": 59,
-        "language": "TypeScript",
-        "created_at": "2026-11-16T07:52:03Z",
-        "updated_at": "2026-11-21T17:09:21Z"
-    },
-    {
-        "name": "turingpot",
-        "url": "https://github.com/tracebit-com/turingpot",
-        "description": "An open-source AI agent honeypot proof of concept for investigating ARTEX and other autonomous offensive frameworks (AOFs).",
-        "stars": 44,
-        "language": "JavaScript",
-        "created_at": "2026-11-19T17:04:07Z",
-        "updated_at": "2026-11-21T06:57:48Z"
-    },
-    {
-        "name": "cipherguard",
-        "url": "https://github.com/ancillacarold-03/cipherguard",
-        "description": "CipherGuard \ud83d\udd10 is a Python-based cybersecurity tool that evaluates users' digital safety practices through interactive questions, identifies potential security risks, and generates personalized reports with recommendations to improve data protection and online safety.",
-        "stars": 14,
+        "name": "noid-privacy-hardening-tool",
+        "url": "https://github.com/kolline17-cell/noid-privacy-hardening-tool",
+        "description": "Hardening Tool: Windows 11 Security Configuration and Hardening Modules",
+        "stars": 213,
         "language": "HTML",
-        "created_at": "2026-11-18T12:59:54Z",
-        "updated_at": "2026-11-18T16:52:11Z"
+        "created_at": "2026-11-26T22:47:53Z",
+        "updated_at": "2026-11-28T16:54:12Z"
     },
     {
-        "name": "claude-purge",
-        "url": "https://github.com/kaso-shit/claude-purge",
-        "description": "claude purge \u00b7 \u4f5c\u8005 \u5955\u68a8 \u00b7 Claude Desktop \u7834\u7532\u8865\u4e01\u5f15\u64ce\uff0816 \u7c7b\u6e05\u5355\u7248\uff09\u3002\u7981\u6b62\u5546\u7528\uff0c\u4ec5\u4f9b\u4e2a\u4eba\u5b66\u4e60\u7814\u7a76\u3002",
-        "stars": 12,
+        "name": "dma-spoofer",
+        "url": "https://github.com/rmskevin70-ship-it/dma-spoofer",
+        "description": "Rust DMA Spoofer: Level Game Enhancement",
+        "stars": 210,
+        "language": "HTML",
+        "created_at": "2026-11-26T21:01:38Z",
+        "updated_at": "2026-11-28T15:35:48Z"
+    },
+    {
+        "name": "MopMonk-DS-1.0-Preview",
+        "url": "https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview",
+        "description": "MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash",
+        "stars": 116,
+        "language": null,
+        "created_at": "2026-11-28T03:18:56Z",
+        "updated_at": "2026-11-29T05:52:25Z"
+    },
+    {
+        "name": "acronis-cyber-protect-2026",
+        "url": "https://github.com/whiteadam6827/acronis-cyber-protect-2026",
+        "description": "Acronis Cyber Protect 2026 for Windows 10/11. Backs up files, disks and whole systems, runs scheduled cloud and local recovery jobs, and scans for malware so you can restore data after a crash or ransomware attack.",
+        "stars": 33,
+        "language": "Rust",
+        "created_at": "2026-11-28T16:52:44Z",
+        "updated_at": "2026-11-29T05:23:52Z"
+    },
+    {
+        "name": "megalodon",
+        "url": "https://github.com/heindall92/megalodon",
+        "description": "Laboratorio de Wireshark sin conexi\u00f3n: capturas sint\u00e9ticas de un pentest, filtros validados al instante, retos guiados y un megalod\u00f3n 3D en WebGL2.",
+        "stars": 27,
         "language": "JavaScript",
-        "created_at": "2026-11-18T14:08:52Z",
-        "updated_at": "2026-11-21T16:32:33Z"
+        "created_at": "2026-11-25T10:26:51Z",
+        "updated_at": "2026-11-28T02:47:02Z"
+    },
+    {
+        "name": "reconai",
+        "url": "https://github.com/R3DRUN3/reconai",
+        "description": "AI that knocks on your own front door \ud83d\udef0\ufe0f",
+        "stars": 13,
+        "language": "Python",
+        "created_at": "2026-11-26T09:33:37Z",
+        "updated_at": "2026-11-29T02:39:19Z"
+    },
+    {
+        "name": "tfael-omni-oss",
+        "url": "https://github.com/khikmadari/tfael-omni-oss",
+        "description": "Self-hosted unified command center: C4ISR tactical map with Cell-ID triangulation, multi-indicator OSINT, intelligence graph, cyber-physical SIEM (MITRE ATT&CK), hash-chained digital forensics, coordinated-behavior detection on social media, and an Android field-agent app with 2D/3D maps. Python + SQLite, React, Kotlin",
+        "stars": 11,
+        "language": "Python",
+        "created_at": "2026-11-24T01:57:30Z",
+        "updated_at": "2026-11-26T09:10:30Z"
+    },
+    {
+        "name": "SecDailyBrief",
+        "url": "https://github.com/Hormerty/SecDailyBrief",
+        "description": "A daily security brief by e-mail: 124 feeds including 20 national CERTs, CISA KEV deadlines and SSVC decisions, alerts to mail, Slack, Discord and Telegram. Windows and Linux.",
+        "stars": 11,
+        "language": "Python",
+        "created_at": "2026-11-24T16:01:48Z",
+        "updated_at": "2026-11-27T20:48:24Z"
     }
 ]
