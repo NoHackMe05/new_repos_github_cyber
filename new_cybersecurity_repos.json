@@ -1,74 +1,47 @@
 [
     {
-        "name": "noid-privacy-hardening-tool",
-        "url": "https://github.com/kolline17-cell/noid-privacy-hardening-tool",
-        "description": "Hardening Tool: Windows 11 Security Configuration and Hardening Modules",
-        "stars": 213,
-        "language": "HTML",
-        "created_at": "2026-11-26T22:47:53Z",
-        "updated_at": "2026-11-28T16:54:12Z"
-    },
-    {
-        "name": "dma-spoofer",
-        "url": "https://github.com/rmskevin70-ship-it/dma-spoofer",
-        "description": "Rust DMA Spoofer: Level Game Enhancement",
-        "stars": 210,
-        "language": "HTML",
-        "created_at": "2026-11-26T21:01:38Z",
-        "updated_at": "2026-11-28T15:35:48Z"
-    },
-    {
-        "name": "MopMonk-DS-1.0-Preview",
-        "url": "https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview",
-        "description": "MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash",
-        "stars": 116,
-        "language": null,
-        "created_at": "2026-11-28T03:18:56Z",
-        "updated_at": "2026-11-29T05:52:25Z"
-    },
-    {
-        "name": "acronis-cyber-protect-2026",
-        "url": "https://github.com/whiteadam6827/acronis-cyber-protect-2026",
-        "description": "Acronis Cyber Protect 2026 for Windows 10/11. Backs up files, disks and whole systems, runs scheduled cloud and local recovery jobs, and scans for malware so you can restore data after a crash or ransomware attack.",
-        "stars": 33,
+        "name": "acronis-cyber-backup-16",
+        "url": "https://github.com/egorov1998/acronis-cyber-backup-16",
+        "description": "Acronis Cyber Backup 16: enterprise backup and disaster recovery suite for Windows 10/11, with full image backups, granular file recovery, Active Protection ransomware defense and cloud and local destination support for IT admins and small business servers.",
+        "stars": 82,
         "language": "Rust",
-        "created_at": "2026-11-28T16:52:44Z",
-        "updated_at": "2026-11-29T05:23:52Z"
+        "created_at": "2026-12-03T22:12:11Z",
+        "updated_at": "2026-12-06T05:59:04Z"
     },
     {
-        "name": "megalodon",
-        "url": "https://github.com/heindall92/megalodon",
-        "description": "Laboratorio de Wireshark sin conexi\u00f3n: capturas sint\u00e9ticas de un pentest, filtros validados al instante, retos guiados y un megalod\u00f3n 3D en WebGL2.",
-        "stars": 27,
-        "language": "JavaScript",
-        "created_at": "2026-11-25T10:26:51Z",
-        "updated_at": "2026-11-28T02:47:02Z"
+        "name": "king-of-the-hill",
+        "url": "https://github.com/DazBot13-boopt/king-of-the-hill",
+        "description": "Single-file bash toolkit for King of the Hill CTF: instant box recon, one-command lockdown, detached crown loop and anti-backdoor daemon. Zero dependencies, no AI \u2014 pure speed.",
+        "stars": 17,
+        "language": "Shell",
+        "created_at": "2026-12-03T04:16:37Z",
+        "updated_at": "2026-12-03T12:00:21Z"
     },
     {
-        "name": "reconai",
-        "url": "https://github.com/R3DRUN3/reconai",
-        "description": "AI that knocks on your own front door \ud83d\udef0\ufe0f",
+        "name": "zt-trust-framework",
+        "url": "https://github.com/cvdoancyber/zt-trust-framework",
+        "description": "Framework \u0111\u00e1nh gi\u00e1 \u0111\u1ed9 tin c\u1eady li\u00ean t\u1ee5c cho Linux theo Zero Trust: c\u1ea3m bi\u1ebfn eBPF (CO-RE) t\u00ednh Trust Score th\u1eddi gian th\u1ef1c cho ti\u1ebfn tr\u00ecnh, ng\u01b0\u1eddi d\u00f9ng, container v\u00e0 n\u00fat, t\u00edch h\u1ee3p SIEM Wazuh",
         "stars": 13,
         "language": "Python",
-        "created_at": "2026-11-26T09:33:37Z",
-        "updated_at": "2026-11-29T02:39:19Z"
+        "created_at": "2026-12-02T14:29:37Z",
+        "updated_at": "2026-12-05T12:19:35Z"
     },
     {
-        "name": "tfael-omni-oss",
-        "url": "https://github.com/khikmadari/tfael-omni-oss",
-        "description": "Self-hosted unified command center: C4ISR tactical map with Cell-ID triangulation, multi-indicator OSINT, intelligence graph, cyber-physical SIEM (MITRE ATT&CK), hash-chained digital forensics, coordinated-behavior detection on social media, and an Android field-agent app with 2D/3D maps. Python + SQLite, React, Kotlin",
+        "name": "Ncode",
+        "url": "https://github.com/N0b1e6/Ncode",
+        "description": "\u6388\u6743\u6e17\u900f\u6d4b\u8bd5 agent\uff1a\u4eba\u673a\u534f\u540c\u3001\u5f3a\u95e8\u7981\u3001\u8bc1\u636e\u95ed\u73af\u3002TSecBench / XBOW / Cybench \u516d\u699c\u524d\u5217\u3002",
         "stars": 11,
-        "language": "Python",
-        "created_at": "2026-11-24T01:57:30Z",
-        "updated_at": "2026-11-26T09:10:30Z"
+        "language": "TypeScript",
+        "created_at": "2026-11-30T06:11:16Z",
+        "updated_at": "2026-12-04T08:23:48Z"
     },
     {
-        "name": "SecDailyBrief",
-        "url": "https://github.com/Hormerty/SecDailyBrief",
-        "description": "A daily security brief by e-mail: 124 feeds including 20 national CERTs, CISA KEV deadlines and SSVC decisions, alerts to mail, Slack, Discord and Telegram. Windows and Linux.",
+        "name": "yama",
+        "url": "https://github.com/CodeByPinar/yama",
+        "description": "Kurumlar i\u00e7in zafiyet y\u00f6netimi: Nessus, OpenVAS, Nmap ve CSV sonu\u00e7lar\u0131n\u0131 tek yerde toplar; CVSS, CISA KEV ve EPSS ile \u00f6nceliklendirir, giderme s\u00fcrelerini izler, risk kabul\u00fcn\u00fc onaya ba\u011flar. PHP 8.3 + MariaDB, Ubuntu 24.04.",
         "stars": 11,
-        "language": "Python",
-        "created_at": "2026-11-24T16:01:48Z",
-        "updated_at": "2026-11-27T20:48:24Z"
+        "language": "PHP",
+        "created_at": "2026-12-04T19:33:32Z",
+        "updated_at": "2026-12-05T22:28:04Z"
     }
 ]
