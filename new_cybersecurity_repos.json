@@ -1,47 +1,110 @@
 [
     {
-        "name": "acronis-cyber-backup-16",
-        "url": "https://github.com/egorov1998/acronis-cyber-backup-16",
-        "description": "Acronis Cyber Backup 16: enterprise backup and disaster recovery suite for Windows 10/11, with full image backups, granular file recovery, Active Protection ransomware defense and cloud and local destination support for IT admins and small business servers.",
-        "stars": 82,
-        "language": "Rust",
-        "created_at": "2026-12-03T22:12:11Z",
-        "updated_at": "2026-12-06T05:59:04Z"
-    },
-    {
-        "name": "king-of-the-hill",
-        "url": "https://github.com/DazBot13-boopt/king-of-the-hill",
-        "description": "Single-file bash toolkit for King of the Hill CTF: instant box recon, one-command lockdown, detached crown loop and anti-backdoor daemon. Zero dependencies, no AI \u2014 pure speed.",
-        "stars": 17,
-        "language": "Shell",
-        "created_at": "2026-12-03T04:16:37Z",
-        "updated_at": "2026-12-03T12:00:21Z"
-    },
-    {
-        "name": "zt-trust-framework",
-        "url": "https://github.com/cvdoancyber/zt-trust-framework",
-        "description": "Framework \u0111\u00e1nh gi\u00e1 \u0111\u1ed9 tin c\u1eady li\u00ean t\u1ee5c cho Linux theo Zero Trust: c\u1ea3m bi\u1ebfn eBPF (CO-RE) t\u00ednh Trust Score th\u1eddi gian th\u1ef1c cho ti\u1ebfn tr\u00ecnh, ng\u01b0\u1eddi d\u00f9ng, container v\u00e0 n\u00fat, t\u00edch h\u1ee3p SIEM Wazuh",
-        "stars": 13,
+        "name": "Plumb",
+        "url": "https://github.com/Exploit-Garbage/Plumb",
+        "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software \u2014 real deployment, live RCE verification, and full reasoning traces.",
+        "stars": 125,
         "language": "Python",
-        "created_at": "2026-12-02T14:29:37Z",
-        "updated_at": "2026-12-05T12:19:35Z"
+        "created_at": "2026-12-12T12:06:44Z",
+        "updated_at": "2026-12-13T11:53:17Z"
     },
     {
-        "name": "Ncode",
-        "url": "https://github.com/N0b1e6/Ncode",
-        "description": "\u6388\u6743\u6e17\u900f\u6d4b\u8bd5 agent\uff1a\u4eba\u673a\u534f\u540c\u3001\u5f3a\u95e8\u7981\u3001\u8bc1\u636e\u95ed\u73af\u3002TSecBench / XBOW / Cybench \u516d\u699c\u524d\u5217\u3002",
-        "stars": 11,
-        "language": "TypeScript",
-        "created_at": "2026-11-30T06:11:16Z",
-        "updated_at": "2026-12-04T08:23:48Z"
+        "name": "loop",
+        "url": "https://github.com/R3DRUN3/loop",
+        "description": "Autonomous, Kubernetes-native offensive security framework",
+        "stars": 85,
+        "language": "Python",
+        "created_at": "2026-12-10T09:49:31Z",
+        "updated_at": "2026-12-13T11:25:11Z"
     },
     {
-        "name": "yama",
-        "url": "https://github.com/CodeByPinar/yama",
-        "description": "Kurumlar i\u00e7in zafiyet y\u00f6netimi: Nessus, OpenVAS, Nmap ve CSV sonu\u00e7lar\u0131n\u0131 tek yerde toplar; CVSS, CISA KEV ve EPSS ile \u00f6nceliklendirir, giderme s\u00fcrelerini izler, risk kabul\u00fcn\u00fc onaya ba\u011flar. PHP 8.3 + MariaDB, Ubuntu 24.04.",
+        "name": "vdp-atlas",
+        "url": "https://github.com/alfa-reza/vdp-atlas",
+        "description": "A curated worldwide list of Vulnerability Disclosure Programs (VDPs)",
+        "stars": 61,
+        "language": "JSON",
+        "created_at": "2026-12-07T03:09:21Z",
+        "updated_at": "2026-12-11T04:03:35Z"
+    },
+    {
+        "name": "Python-Programming",
+        "url": "https://github.com/Hazrat-Ali9/Python-Programming",
+        "description": "\ud83c\udf51 Python \ud83c\udf4f is \ud83c\udf4e a \ud83c\udf4a versatile \ud83c\udf45 high \ud83e\uded2 level \ud83c\udf54 programming \ud83c\udf30 language \ud83c\udf5f widely \ud83e\uddc1 used \ud83e\udd80 in \ud83c\udf5a software \ud83c\udf6f development \ud83e\udd43 automation \ud83c\udf82 data \ud83c\udf77 engineering \ud83e\uddc9 artificial \ud83c\udf7a intelligence \ud83e\uddca machine \ud83c\udf52 learning \ud83e\uded1 scientific \ud83c\udfe6 computing \ud83c\udfef web \ud83c\udfe4 development \ud83d\ude82 and \ud83c\udfdf cybersecurity \ud83d\ude9e",
+        "stars": 55,
+        "language": null,
+        "created_at": "2026-12-10T04:34:24Z",
+        "updated_at": "2026-12-12T00:45:37Z"
+    },
+    {
+        "name": "surfshark-one-subscription-free",
+        "url": "https://github.com/DiskCycleLadle/surfshark-one-subscription-free",
+        "description": "Surfshark One Subscription Free is an all-in-one cybersecurity suite designed for encrypting web traffic, blocking malware, scanning data breaches, and protecting personal identity online. Privacy-focused users rely on this utility to secure multiple devices, receive real-time leak alerts, and maintain private browsing across public networks.",
+        "stars": 50,
+        "language": "Rust",
+        "created_at": "2026-12-07T19:54:00Z",
+        "updated_at": "2026-12-09T18:21:29Z"
+    },
+    {
+        "name": "kaspersky-vpn-unlimited",
+        "url": "https://github.com/brickdoctorjinx/kaspersky-vpn-unlimited",
+        "description": "Kaspersky VPN Unlimited is a high-speed virtual private network service designed for encrypting internet traffic, masking IP addresses, and protecting personal data across global servers. Users rely on this subscription to secure public Wi-Fi connections, bypass geo-restrictions, and prevent online tracking.",
+        "stars": 50,
+        "language": "Go",
+        "created_at": "2026-12-08T21:35:45Z",
+        "updated_at": "2026-12-09T21:43:08Z"
+    },
+    {
+        "name": "HACKSEEK-DSH",
+        "url": "https://github.com/ohshinobad/HACKSEEK-DSH",
+        "description": "HACKSEEK DSH \u00b7 \u672c\u673a AI \u5b89\u5168\u5de5\u7a0b\u5de5\u4f5c\u53f0 | 12,686 skills \u00b7 one-click Windows installer \u00b7 local-first",
+        "stars": 29,
+        "language": "JavaScript",
+        "created_at": "2026-12-09T13:40:44Z",
+        "updated_at": "2026-12-12T15:12:16Z"
+    },
+    {
+        "name": "cybersec",
+        "url": "https://github.com/ILYA1410/cybersec",
+        "description": "Bilingual cybersecurity training game with 28 interactive missions and offline play.",
+        "stars": 22,
+        "language": "JavaScript",
+        "created_at": "2026-12-10T20:17:53Z",
+        "updated_at": "2026-12-12T08:58:03Z"
+    },
+    {
+        "name": "ot-security-handbook",
+        "url": "https://github.com/selmux/ot-security-handbook",
+        "description": "A free, community-driven ICS/OT cybersecurity handbook covering industrial architectures, protocols, security standards, threat detection, incident response, open-source tools, hands-on labs, career development, and job interview preparation. Arabic edition by Dr. Sulaiman Alhasawi \u2014 ZeronTek.",
+        "stars": 17,
+        "language": "Python",
+        "created_at": "2026-12-07T10:55:30Z",
+        "updated_at": "2026-12-13T02:03:38Z"
+    },
+    {
+        "name": "kali-linux-course-2027",
+        "url": "https://github.com/justxor/kali-linux-course-2027",
+        "description": "\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u044b\u0439 \u043a\u0443\u0440\u0441 Kali Linux 2027 \u0441 \u043d\u0443\u043b\u044f \u043d\u0430 \u0440\u0443\u0441\u0441\u043a\u043e\u043c: \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430 \u0432 VirtualBox, VMware \u0438 UTM, \u043a\u043e\u043c\u0430\u043d\u0434\u044b Linux \u0438 Bash, TCP/IP, Wireshark, \u0437\u0430\u0449\u0438\u0442\u0430 Linux, \u0444\u043e\u0440\u0435\u043d\u0437\u0438\u043a\u0430 \u0438 \u043f\u0440\u0430\u043a\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0437\u0430\u0434\u0430\u043d\u0438\u044f.",
+        "stars": 15,
+        "language": null,
+        "created_at": "2026-12-11T07:20:09Z",
+        "updated_at": "2026-12-13T11:44:32Z"
+    },
+    {
+        "name": "PDPL",
+        "url": "https://github.com/AliCreating/PDPL",
+        "description": "Agent skill that audits a project against Saudi PDPL, NCA cybersecurity controls and sector rules",
+        "stars": 12,
+        "language": "Python",
+        "created_at": "2026-12-08T16:48:01Z",
+        "updated_at": "2026-12-10T05:04:12Z"
+    },
+    {
+        "name": "Awesome-Coding-Agent-Data-Synthesis",
+        "url": "https://github.com/Luoyingfeng8/Awesome-Coding-Agent-Data-Synthesis",
+        "description": "A curated list of public training datasets, benchmarks, and papers on coding-agent data synthesis across SWE, Terminal, Cybersecurity, Frontend & Application, and Scientific domains.",
         "stars": 11,
-        "language": "PHP",
-        "created_at": "2026-12-04T19:33:32Z",
-        "updated_at": "2026-12-05T22:28:04Z"
+        "language": null,
+        "created_at": "2026-12-10T14:04:00Z",
+        "updated_at": "2026-12-12T11:19:49Z"
     }
 ]
